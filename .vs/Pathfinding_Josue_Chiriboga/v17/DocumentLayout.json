@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Mis Documentos\\Desktop\\UDLA\\Desarrollo de Videojuegos\\Progreso 2\\Pathfinding\\Pathfinding_Josue_Chiriboga\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{177F3AAC-64B2-6113-844F-BB73939F2159}|Assembly-CSharp.csproj|d:\\mis documentos\\desktop\\udla\\desarrollo de videojuegos\\progreso 2\\pathfinding\\pathfinding_josue_chiriboga\\assets\\scripts\\moverpareduniversal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{177F3AAC-64B2-6113-844F-BB73939F2159}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\moverpareduniversal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{177F3AAC-64B2-6113-844F-BB73939F2159}|Assembly-CSharp.csproj|D:\\Mis Documentos\\Desktop\\UDLA\\Desarrollo de Videojuegos\\Progreso 2\\Pathfinding\\Pathfinding_Josue_Chiriboga\\assets\\scripts\\clicktomove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{177F3AAC-64B2-6113-844F-BB73939F2159}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\clicktomove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MoverParedUniversal.cs",
+              "DocumentMoniker": "D:\\Mis Documentos\\Desktop\\UDLA\\Desarrollo de Videojuegos\\Progreso 2\\Pathfinding\\Pathfinding_Josue_Chiriboga\\Assets\\Scripts\\MoverParedUniversal.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MoverParedUniversal.cs",
+              "ToolTip": "D:\\Mis Documentos\\Desktop\\UDLA\\Desarrollo de Videojuegos\\Progreso 2\\Pathfinding\\Pathfinding_Josue_Chiriboga\\Assets\\Scripts\\MoverParedUniversal.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MoverParedUniversal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T16:12:47.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClickToMove.cs",
+              "DocumentMoniker": "D:\\Mis Documentos\\Desktop\\UDLA\\Desarrollo de Videojuegos\\Progreso 2\\Pathfinding\\Pathfinding_Josue_Chiriboga\\Assets\\Scripts\\ClickToMove.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ClickToMove.cs",
+              "ToolTip": "D:\\Mis Documentos\\Desktop\\UDLA\\Desarrollo de Videojuegos\\Progreso 2\\Pathfinding\\Pathfinding_Josue_Chiriboga\\Assets\\Scripts\\ClickToMove.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ClickToMove.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T15:36:15.865Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
